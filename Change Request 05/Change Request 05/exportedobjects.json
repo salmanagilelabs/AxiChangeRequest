@@ -1,0 +1,9 @@
+{
+  "latest": "version2",
+ "version2": {
+    "tstruct": "Design Mode Functionality (desig)"
+  },
+  "version1": {
+    "tstruct": "Design Mode Functionality (desig),Test accept expression (tfmae)"
+  }
+}
