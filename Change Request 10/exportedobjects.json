@@ -1,11 +1,9 @@
 {
-  "latest": "version2",
- "version2": {
-    "tstruct": "Axi Item Master (axitm),City Master Check Test (cimct),Department Master Check (DEPC),Employee Master Check (empc),Employee Master Check Test (empct),State Master Check Test (smct)",
-    "iview": "Axi Item Master Report (axivitm)"
-  },
   "version1": {
-    "tstruct": "Axi Item Master (axitm),City Master Check Test (cimct),Department Master Check (DEPC),Employee Master Check (empc),Employee Master Check Test (empct),State Master Check Test (smct)",
-    "iview": "Axi Item Master Report (axivitm)"
+    "tstruct": "AxImport (aximp),AxPut All Fields (axput),Data and time axlist (dtimd),Mask and Patterns (mskpt),Deskform 12/01/2026 (defm),Time Sheet Entry (times)"
+  },
+  "latest": "version2",
+  "version2": {
+    "tstruct": "Task Status (axtas),Time Sheet Entry (times)"
   }
 }
