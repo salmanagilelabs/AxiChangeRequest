@@ -1,0 +1,8 @@
+﻿{
+  "Version1": {
+    "tstruct": "Task Types (taskp),Task Status (axtas),Material Request (mater),Tasks (tassk)"
+  },
+  "Version2": {
+    "tstruct": "Material Request (mater),Tasks (tassk)"
+  }
+}
