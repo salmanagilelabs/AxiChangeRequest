@@ -1,0 +1,11 @@
+{
+  "latest": "version2",
+ "version2": {
+    "tstruct": "Axi Item Master (axitm),City Master Check Test (cimct),Department Master Check (DEPC),Employee Master Check (empc),Employee Master Check Test (empct),State Master Check Test (smct)",
+    "iview": "Axi Item Master Report (axivitm)"
+  },
+  "version1": {
+    "tstruct": "Axi Item Master (axitm),City Master Check Test (cimct),Department Master Check (DEPC),Employee Master Check (empc),Employee Master Check Test (empct),State Master Check Test (smct)",
+    "iview": "Axi Item Master Report (axivitm)"
+  }
+}
